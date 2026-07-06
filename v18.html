@@ -1,0 +1,656 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VK 8 | Virat Kohli Signature Shoe</title>
+  <link rel="icon" type="image/x-icon" href="favicon.ico" />
+  <style>
+    :root {
+      --primary: #2874f0;
+      --accent: #fb641b;
+      --surface: #ffffff;
+      --surface-muted: #f2f4f7;
+      --text: #212121;
+      --muted: #6b7280;
+      --border: #d2d7e0;
+      --shadow: rgba(15, 23, 42, 0.12);
+      font-family: 'Inter', system-ui, sans-serif;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      min-height: 100vh;
+      background: #f1f3f6;
+      color: var(--text);
+      line-height: 1.6;
+    }
+
+    .page {
+      width: min(1200px, calc(100% - 32px));
+      margin: 0 auto;
+      padding: 0 0 64px;
+    }
+
+    .topbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 18px;
+      padding: 14px 24px;
+      background: var(--primary);
+      color: #fff;
+      border-bottom: 1px solid rgba(255,255,255,0.12);
+      border-radius: 0 0 20px 20px;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      text-decoration: none;
+      color: #fff;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      font-size: 1.1rem;
+    }
+
+    .brand .mark {
+      width: 42px;
+      height: 42px;
+      border-radius: 12px;
+      background: #fff;
+      display: grid;
+      place-items: center;
+      color: var(--primary);
+      font-weight: 800;
+      font-size: 1rem;
+    }
+
+    .search-bar {
+      flex: 1;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      padding: 10px 14px;
+      background: rgba(255,255,255,0.95);
+      border-radius: 999px;
+      border: 1px solid rgba(255,255,255,0.18);
+    }
+
+    .search-bar input {
+      width: 100%;
+      border: none;
+      outline: none;
+      font-size: 0.95rem;
+      color: var(--text);
+      background: transparent;
+    }
+
+    .top-links {
+      display: flex;
+      gap: 20px;
+      align-items: center;
+      font-size: 0.95rem;
+    }
+
+    .top-links a {
+      color: #fff;
+      text-decoration: none;
+    }
+
+    .hero {
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      gap: 32px;
+      align-items: start;
+      margin-top: 24px;
+    }
+
+    .hero-copy {
+      display: grid;
+      gap: 22px;
+    }
+
+    .eyebrow {
+      text-transform: uppercase;
+      color: var(--accent);
+      letter-spacing: 0.18em;
+      font-size: 0.8rem;
+    }
+
+    h1 {
+      font-size: clamp(2rem, 3vw, 3.2rem);
+      margin-bottom: 0;
+      line-height: 1.05;
+    }
+
+    p.lead {
+      color: var(--muted);
+      font-size: 1rem;
+      max-width: 640px;
+    }
+
+    .hero-badges {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      margin-top: 4px;
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 10px 14px;
+      border-radius: 999px;
+      background: #ffffff;
+      color: var(--text);
+      border: 1px solid #e5e7eb;
+      font-size: 0.93rem;
+    }
+
+    .product-panel {
+      background: #ffffff;
+      border-radius: 24px;
+      box-shadow: 0 22px 50px var(--shadow);
+      padding: 28px;
+      display: grid;
+      gap: 24px;
+      border: 1px solid #e5e7eb;
+    }
+
+    .product-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+    }
+
+    .product-header h2 {
+      font-size: 1.4rem;
+      margin: 0;
+      color: var(--text);
+    }
+
+    .rating {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 8px 12px;
+      background: #f7f9fc;
+      border-radius: 999px;
+      color: var(--text);
+      font-weight: 700;
+      font-size: 0.95rem;
+    }
+
+    .price-block {
+      display: flex;
+      align-items: baseline;
+      gap: 18px;
+      flex-wrap: wrap;
+    }
+
+    .price {
+      font-size: 2.2rem;
+      color: var(--text);
+      font-weight: 800;
+    }
+
+    .mrp {
+      color: var(--muted);
+      text-decoration: line-through;
+    }
+
+    .offer-list {
+      display: grid;
+      gap: 10px;
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+
+    .offer-item {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .offer-item::before {
+      content: '•';
+      color: var(--accent);
+    }
+
+    .product-options {
+      display: grid;
+      gap: 16px;
+    }
+
+    .size-label {
+      color: var(--muted);
+      font-size: 0.9rem;
+      text-transform: uppercase;
+      letter-spacing: 0.14em;
+    }
+
+    .size-grid {
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .size-pill {
+      border: 1px solid #d2d7e0;
+      background: #f8fafc;
+      color: var(--text);
+      border-radius: 999px;
+      padding: 12px 16px;
+      cursor: pointer;
+      font-weight: 700;
+      transition: transform 0.2s ease, background 0.2s ease, border-color 0.2s ease;
+    }
+
+    .size-pill:hover,
+    .size-pill.active {
+      background: #e8f0ff;
+      border-color: #8ab4f8;
+      transform: translateY(-1px);
+    }
+
+    .action-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      align-items: center;
+    }
+
+    .button {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      min-width: 160px;
+      border: none;
+      border-radius: 999px;
+      padding: 14px 24px;
+      cursor: pointer;
+      font-weight: 700;
+      text-decoration: none;
+      transition: transform 0.2s ease, background 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .button-primary {
+      background: var(--accent);
+      color: #fff;
+      box-shadow: 0 14px 28px rgba(251,100,27,0.25);
+    }
+
+    .button-secondary {
+      background: #f7f9fc;
+      color: var(--text);
+      border: 1px solid #d2d7e0;
+    }
+
+    .button:hover {
+      transform: translateY(-1px);
+    }
+
+    .button-ordered.active {
+      background: #0d4ea3;
+    }
+
+    .hero-image {
+      position: relative;
+      border-radius: 24px;
+      overflow: hidden;
+      background: linear-gradient(180deg, #eff6ff, #dbeafe);
+      display: grid;
+      place-items: center;
+      padding: 24px;
+      box-shadow: 0 20px 50px rgba(15,23,42,0.12);
+    }
+
+    .hero-image img {
+      width: 100%;
+      max-width: 520px;
+      border-radius: 24px;
+      object-fit: cover;
+    }
+
+    .info-card {
+      background: #ffffff;
+      border-radius: 24px;
+      border: 1px solid #e5e7eb;
+      padding: 22px;
+      box-shadow: 0 16px 32px rgba(15,23,42,0.08);
+      display: grid;
+      gap: 14px;
+      margin-top: 18px;
+      width: min(100%, 420px);
+    }
+
+    .info-card h3 {
+      margin: 0;
+      font-size: 1rem;
+      color: var(--muted);
+    }
+
+    .info-card p {
+      margin: 0;
+      color: var(--text);
+    }
+
+    .section-header {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      margin: 42px 0 18px;
+    }
+
+    .section-header h2 {
+      margin: 0;
+      font-size: 1.7rem;
+      color: var(--text);
+    }
+
+    .section-header p {
+      margin: 0;
+      color: var(--muted);
+      max-width: 560px;
+    }
+
+    .product-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 20px;
+    }
+
+    .product-card {
+      background: #ffffff;
+      border: 1px solid #e5e7eb;
+      border-radius: 24px;
+      overflow: hidden;
+      box-shadow: 0 18px 40px rgba(15,23,42,0.08);
+      display: grid;
+      gap: 12px;
+    }
+
+    .product-card img {
+      width: 100%;
+      height: 250px;
+      object-fit: cover;
+    }
+
+    .product-card-body {
+      padding: 18px;
+      display: grid;
+      gap: 10px;
+    }
+
+    .product-card-body h3 {
+      margin: 0;
+      font-size: 1rem;
+      color: var(--text);
+    }
+
+    .product-card-body p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+
+    .product-card .price {
+      font-size: 1.2rem;
+      color: var(--text);
+      font-weight: 700;
+    }
+
+    .badge-mini {
+      display: inline-flex;
+      padding: 6px 10px;
+      border-radius: 999px;
+      background: #eff6ff;
+      color: #1d4ed8;
+      font-size: 0.8rem;
+      font-weight: 700;
+      width: fit-content;
+    }
+
+    .product-card .mrp {
+      text-decoration: line-through;
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+
+    .footer {
+      margin-top: 48px;
+      padding-top: 26px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 16px;
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+
+    .footer-links {
+      display: flex;
+      gap: 18px;
+      flex-wrap: wrap;
+    }
+
+    .toast {
+      position: fixed;
+      bottom: 24px;
+      right: 24px;
+      background: #fff;
+      padding: 16px 22px;
+      border-radius: 20px;
+      border: 1px solid rgba(40,116,240,0.12);
+      color: var(--text);
+      box-shadow: 0 18px 40px rgba(15,23,42,0.18);
+      opacity: 0;
+      transform: translateY(16px);
+      pointer-events: none;
+      transition: opacity 0.2s ease, transform 0.2s ease;
+      z-index: 50;
+    }
+
+    .toast.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    @media (max-width: 980px) {
+      .hero {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 680px) {
+      .page {
+        width: min(100%, calc(100% - 24px));
+      }
+
+      .topbar {
+        flex-direction: column;
+        align-items: stretch;
+      }
+
+      .search-bar {
+        width: 100%;
+      }
+
+      .hero {
+        gap: 24px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <div class="topbar">
+      <a href="#" class="brand">
+        <span class="mark">VK</span>
+        <span>VICTORY KICKS</span>
+      </a>
+      <div class="search-bar">
+        <span>🔍</span>
+        <input type="search" placeholder="Search for Virat Kohli Sneakers, size 8, One 8..." aria-label="Search products" />
+      </div>
+      <div class="top-links">
+        <a href="#buy">Cart</a>
+        <a href="#">Login</a>
+      </div>
+    </div>
+
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">One 8 Collection</p>
+        <h1>Virat Kohli Signature Cricket Training Shoe</h1>
+        <p class="lead">The official Virat Kohli performance sneaker, made for quick footwork, explosive grip and stadium-ready style.</p>
+        <div class="hero-badges">
+          <span class="badge">Best Seller</span>
+          <span class="badge">Limited Stock</span>
+          <span class="badge">Free Delivery</span>
+        </div>
+
+        <div class="product-panel">
+          <div class="product-header">
+            <h2>One 8 Victory Shoe</h2>
+            <span class="rating">4.8 ★</span>
+          </div>
+          <div class="price-block">
+            <span class="price">₹5,999</span>
+            <span class="mrp">₹7,499</span>
+          </div>
+          <div class="offer-list">
+            <div class="offer-item">Flat 20% off on first purchase</div>
+            <div class="offer-item">Extra ₹500 off with SBI credit card</div>
+            <div class="offer-item">Fast delivery in 2 days</div>
+          </div>
+
+          <div class="product-options">
+            <span class="size-label">Select your size</span>
+            <div class="size-grid" role="radiogroup" aria-label="Select shoe size">
+              <button class="size-pill active" type="button" data-size="8" aria-pressed="true">8</button>
+              <button class="size-pill" type="button" data-size="8.5">8.5</button>
+              <button class="size-pill" type="button" data-size="9">9</button>
+              <button class="size-pill" type="button" data-size="9.5">9.5</button>
+            </div>
+          </div>
+
+          <div class="action-row">
+            <a id="buyButton" class="button button-primary" href="#" aria-label="Purchase Virat Kohli One 8 Shoe">Add to Cart</a>
+            <a class="button button-secondary" href="#buy">Buy Now</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-image" id="heroImage">
+        <img src="https://images.unsplash.com/photo-1516542076529-1ea3854896f3?auto=format&fit=crop&w=1000&q=80" alt="Virat Kohli themed red performance shoe" />
+        <div class="info-card">
+          <h3>Why this shoe?</h3>
+          <p>Designed for athletes who demand fast movement, strong support, and a confident look on and off the field.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="products">
+      <div class="section-header">
+        <h2>Customers also viewed</h2>
+        <p>Explore popular One 8 shoes and accessories that match the Virat Kohli style.</p>
+      </div>
+      <div class="product-grid">
+        <article class="product-card">
+          <img src="https://images.unsplash.com/photo-1511381939415-37ac1a2c9c4e?auto=format&fit=crop&w=800&q=80" alt="Red athletic shoe" />
+          <div class="product-card-body">
+            <span class="badge-mini">Best Seller</span>
+            <h3>One 8 Velocity Runner</h3>
+            <p class="price">₹4,299 <span class="mrp">₹5,499</span></p>
+          </div>
+        </article>
+        <article class="product-card">
+          <img src="https://images.unsplash.com/photo-1528701800489-20b1c19f38c0?auto=format&fit=crop&w=800&q=80" alt="Black and red sports shoe" />
+          <div class="product-card-body">
+            <span class="badge-mini">Limited</span>
+            <h3>One 8 Power Grip</h3>
+            <p class="price">₹5,799 <span class="mrp">₹7,299</span></p>
+          </div>
+        </article>
+        <article class="product-card">
+          <img src="https://images.unsplash.com/photo-1519741495846-d0ad0b8bcfd4?auto=format&fit=crop&w=800&q=80" alt="White sneakers with red accents" />
+          <div class="product-card-body">
+            <span class="badge-mini">New</span>
+            <h3>One 8 Pro Trainer</h3>
+            <p class="price">₹6,299 <span class="mrp">₹7,999</span></p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <div class="footer">
+      <div>Virat Kohli Signature Shoe © 2026</div>
+      <div class="footer-links">
+        <a href="#">Privacy</a>
+        <a href="#">Shipping</a>
+        <a href="#">Contact</a>
+      </div>
+    </div>
+  </div>
+  <div class="toast" id="toast" aria-live="polite">Size 8 selected.</div>
+  <script>
+    const sizeButtons = document.querySelectorAll('.size-pill');
+    const toast = document.getElementById('toast');
+    const buyButton = document.getElementById('buyButton');
+    const heroImage = document.getElementById('heroImage');
+    let selectedSize = '8';
+    let toastTimeout;
+
+    function showToast(message) {
+      toast.textContent = message;
+      toast.classList.add('visible');
+      clearTimeout(toastTimeout);
+      toastTimeout = setTimeout(() => toast.classList.remove('visible'), 2800);
+    }
+
+    sizeButtons.forEach(button => {
+      button.addEventListener('click', () => {
+        sizeButtons.forEach(btn => {
+          btn.classList.toggle('active', btn === button);
+          btn.setAttribute('aria-pressed', btn === button ? 'true' : 'false');
+        });
+        selectedSize = button.dataset.size;
+        showToast(`Size ${selectedSize} selected.`);
+      });
+    });
+
+    buyButton.addEventListener('click', event => {
+      event.preventDefault();
+      showToast(`Added size ${selectedSize} to cart.`);
+      buyButton.classList.add('active');
+      setTimeout(() => buyButton.classList.remove('active'), 2200);
+    });
+
+    heroImage.addEventListener('mousemove', event => {
+      const rect = heroImage.getBoundingClientRect();
+      const x = (event.clientX - rect.left) / rect.width - 0.5;
+      const y = (event.clientY - rect.top) / rect.height - 0.5;
+      heroImage.style.transform = `translate3d(${x * 12}px, ${y * 8}px, 0)`;
+    });
+
+    heroImage.addEventListener('mouseleave', () => {
+      heroImage.style.transform = 'translate3d(0, 0, 0)';
+    });
+  </script>
+</body>
+</html>
